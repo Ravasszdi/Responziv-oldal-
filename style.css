@@ -1,0 +1,92 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    background-color: gray;
+    background-image: url("kepek/hatterem3.jpg");
+}
+
+h1 {
+    margin: 0;
+    margin-bottom: 10px;
+    padding-top: 5px;
+    text-align: center;
+    word-spacing: 10px;
+    border-bottom: 5px dotted black;
+
+}
+
+h2 {
+    padding: 20px;
+}
+
+p {
+    font-size: 20px;
+}
+
+.main{
+    margin: 0 auto;
+    max-width: 800px;
+    width: 80%;
+    background-color: gray;
+}
+
+.szoveg {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 20px;
+}
+
+.szoveg p {
+    margin: 0;
+    padding: 10px;
+    text-align: justify;
+}
+
+.szoveg img {
+    width: 100%;
+    padding: 10px;
+}
+
+.menu{
+    background-color: darkslategrey;
+    margin: 0;
+    padding: 0;
+}
+
+.menu ul {
+    margin: 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr auto auto 7fr;
+}
+.menu a {
+    text-decoration: none;
+    color: cornsilk;
+    text-align: center;
+}
+
+.menu li {
+    margin: auto;
+    padding: 20px;
+}
+
+.menu li:hover {
+    background-color: blue;
+}
+
+@media screen and (max-width: 800px) {
+    .main{
+        width: 100%;
+    }
+    
+    .szoveg {
+        grid-template-columns: 1fr;
+    }
+
+    .menu ul {
+        grid-template-columns: auto;
+    }
+}
